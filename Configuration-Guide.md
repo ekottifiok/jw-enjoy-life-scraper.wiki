@@ -1,5 +1,3 @@
-# Configuration Guide
-
 ## `config.json` Format
 
 The `config.json` file must reside in the working directory of the application execution path.
